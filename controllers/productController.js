@@ -52,7 +52,7 @@ exports.getProductById = async (req, res) => {
 };
 
 // ✅ Create a new product
-const Product = require('../models/productModel');
+
 
 exports.createProduct = async (req, res) => {
   try {
